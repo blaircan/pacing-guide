@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fall 2026 Seminary Pacing Guide · For Parents</title>
+  <meta name="description" content="Parent-friendly Fall 2026 Old Testament Seminary pacing guide with links to each lesson in the Student Manual." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0b3d5c;
+      --navy-deep: #072a40;
+      --gold: #c4a35a;
+      --gold-soft: #f4ecd8;
+      --cream: #faf8f4;
+      --white: #ffffff;
+      --ink: #1c2430;
+      --muted: #5b6775;
+      --line: #e4e0d6;
+      --scripture: #e8f2f8;
+      --lifeprep: #f3efe6;
+      --assess: #eef6ee;
+      --noschool: #f3f1ef;
+      --today: #fff7df;
+      --shadow: 0 10px 30px rgba(11, 61, 92, 0.08);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Source Sans 3", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top right, rgba(196, 163, 90, 0.12), transparent 28%),
+        linear-gradient(180deg, #f7f4ec 0%, var(--cream) 220px, var(--cream) 100%);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    a { color: var(--navy); }
+
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 3rem;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 60%, #0f4d6e 100%);
+      color: #fff;
+      border-radius: calc(var(--radius) + 4px);
+      padding: 2rem 1.5rem 1.75rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 1.25rem;
+    }
+
+    header.hero::after {
+      content: "";
+      position: absolute;
+      right: -40px;
+      top: -40px;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: rgba(196, 163, 90, 0.18);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.55rem;
+    }
+
+    h1 {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: clamp(1.75rem, 4vw, 2.45rem);
+      line-height: 1.15;
+      font-weight: 700;
+      margin-bottom: 0.55rem;
+      max-width: 18ch;
+    }
+
+    .hero p {
+      max-width: 58ch;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.05rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1.15rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      border-radius: 999px;
+      padding: 0.55rem 1rem;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 2px solid transparent;
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy-deep);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .panel h2 {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 1.25rem;
+      color: var(--navy);
+      margin-bottom: 0.55rem;
+    }
+
+    .panel p, .panel li {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .panel ul {
+      margin: 0.5rem 0 0 1.15rem;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .chip {
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--navy);
+      border-radius: 999px;
+      padding: 0.4rem 0.85rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .chip.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem 0.9rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .dot {
+      width: 0.7rem;
+      height: 0.7rem;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot.scripture { background: #7eb6d4; }
+    .dot.lifeprep { background: #c4a35a; }
+    .dot.assess { background: #7bbf8a; }
+    .dot.noschool { background: #b7b1a8; }
+
+    .week {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+
+    .week-head {
+      background: linear-gradient(90deg, var(--gold-soft), #fff);
+      border-bottom: 1px solid var(--line);
+      padding: 0.9rem 1.1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1rem;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .week-head h3 {
+      font-family: "Source Serif 4", Georgia, serif;
+      color: var(--navy);
+      font-size: 1.12rem;
+    }
+
+    .week-range {
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      background: #fcfbf8;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    tr.today {
+      background: var(--today);
+      outline: 2px solid rgba(196, 163, 90, 0.55);
+      outline-offset: -2px;
+    }
+
+    tr.noschool { background: var(--noschool); }
+    tr.lifeprep { background: var(--lifeprep); }
+    tr.assess { background: var(--assess); }
+    tr.scripture { background: var(--scripture); }
+
+    .date-cell {
+      white-space: nowrap;
+      min-width: 7.5rem;
+    }
+
+    .dow {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .date-num {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 1rem;
+    }
+
+    .lesson-list {
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .lesson-link {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 0.4rem;
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .lesson-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .lesson-link .arrow {
+      color: var(--gold);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      padding: 0.12rem 0.45rem;
+      margin-right: 0.25rem;
+      vertical-align: middle;
+    }
+
+    .badge.scripture { background: #d5ebf6; color: #0b4a68; }
+    .badge.lifeprep { background: #efe2bf; color: #6a5220; }
+    .badge.assess { background: #d9f0de; color: #245c32; }
+    .badge.mastery { background: #e6e0f5; color: #4a3480; }
+    .badge.event { background: #ebe7e2; color: #5a534a; }
+
+    .notes {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .plain-title {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    footer {
+      margin-top: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    footer a { font-weight: 700; }
+
+    .jump {
+      position: sticky;
+      top: 0.5rem;
+      z-index: 5;
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.45rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 6px 18px rgba(11, 61, 92, 0.06);
+    }
+
+    .jump a {
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy);
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .jump a:hover, .jump a:focus {
+      background: var(--navy);
+      color: #fff;
+    }
+
+    @media (max-width: 720px) {
+      th:nth-child(3),
+      td:nth-child(3) { display: none; }
+
+      th, td { padding: 0.75rem 0.7rem; }
+
+      .date-cell { min-width: 4.5rem; }
+
+      .notes-mobile {
+        display: block;
+        margin-top: 0.35rem;
+        color: var(--muted);
+        font-size: 0.88rem;
+        font-weight: 500;
+      }
+    }
+
+    @media (min-width: 721px) {
+      .notes-mobile { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow">Old Testament Seminary · Fall 2026</div>
+      <h1>Pacing Guide for Parents</h1>
+      <p>
+        See what your student is learning each day. Lesson titles link to the
+        <strong>Old Testament Seminary Student Manual (2026)</strong> so you can study along at home.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-student-manual-2026?lang=eng" target="_blank" rel="noopener noreferrer">Open Student Manual</a>
+        <a class="btn btn-outline" href="#schedule">Jump to schedule</a>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>How to use this guide</h2>
+      <ul>
+        <li>Blue rows are scripture lessons. Gold rows are Life Preparation lessons. Green rows are assessments.</li>
+        <li>Tap a lesson title to open that exact lesson in the Church’s Student Manual.</li>
+        <li>Life Preparation lessons (#184–208) may be taught in a flexible order; this calendar shows the planned sequence for our class.</li>
+        <li>Students need to attend <strong>at least one “Assess Your Learning”</strong> day during the semester for credit.</li>
+        <li>We follow the Bentonville school district calendar for vacations and snow days.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Semester calendar</h2>
+      <p>
+        <strong>Term 1:</strong> August 13 (Thursday) – December 15 (Tuesday), tentative on exam schedule<br />
+        <strong>Term 2:</strong> January 5 (Tuesday) – May 7 (Friday), tentative depending on senior last day
+      </p>
+    </section>
+
+    <nav class="jump" aria-label="Jump to month">
+      <a href="#aug">August</a>
+      <a href="#sep">September</a>
+      <a href="#oct">October</a>
+      <a href="#nov">November</a>
+      <a href="#dec">December</a>
+    </nav>
+
+    <div class="controls" id="schedule">
+      <div class="filters" role="group" aria-label="Filter schedule">
+        <button type="button" class="chip active" data-filter="all">All days</button>
+        <button type="button" class="chip" data-filter="scripture">Scripture</button>
+        <button type="button" class="chip" data-filter="lifeprep">Life Prep</button>
+        <button type="button" class="chip" data-filter="assess">Assessments</button>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="dot scripture"></i> Scripture</span>
+        <span><i class="dot lifeprep"></i> Life Prep</span>
+        <span><i class="dot assess"></i> Assessment / Mastery</span>
+        <span><i class="dot noschool"></i> No class</span>
+      </div>
+    </div>
+
+    <div id="weeks"></div>
+
+    <footer>
+      <p>
+        Based on the Fall 2026 class pacing guide · Lessons link to the
+        <a href="https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-student-manual-2026?lang=eng" target="_blank" rel="noopener noreferrer">Old Testament Seminary Student Manual (2026)</a>
+      </p>
+      <p style="margin-top:0.35rem;">Content © The Church of Jesus Christ of Latter-day Saints · Local pacing for classroom use</p>
+    </footer>
+  </div>
+
+  <script>
+    const BASE = "https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-student-manual-2026";
+    const q = "?lang=eng";
+
+    const LESSONS = {
+      98:  ["32-job/322-job-14-19", "Job 14; 19 — “I Know That My Redeemer Liveth”"],
+      99:  ["32-job/323-job-21-42", "Job 21–24; 38–40; 42 — Seeing Trials with an Eternal Perspective"],
+      100: ["33-psalms-1-46/331-intro-to-pslams-1", "Introduction to Psalms, Part 1 — Prophecies of Jesus Christ"],
+      101: ["33-psalms-1-46/332-intro-to-pslams-2", "Introduction to Psalms, Part 2 — Worship the Lord and Praise His Name"],
+      102: ["33-psalms-1-46/333-psalm-23", "Psalm 23 — “The Lord Is My Shepherd”"],
+      103: ["33-psalms-1-46/334-psalm-24", "Psalm 24 — “Who Shall Ascend into the Hill of the Lord?”"],
+      104: ["34-psalms-49-86/341-psalm-51", "Psalm 51 — “Cleanse Me from My Sin”"],
+      105: ["34-psalms-49-86/342-psalm-61-86", "Psalms 61–86 — “Give Ear to My Prayer, O God”"],
+      106: ["34-psalms-49-86/343-doctrinal-mastery-practice-7", "Doctrinal Mastery Practice 7"],
+      107: ["35-psalms-102-150/351-psalm-119", "Psalm 119 — “I Love Thy Commandments Above Gold”"],
+      108: ["35-psalms-102-150/352-psalm-136", "Psalm 136 — “O Give Thanks unto the Lord”"],
+      109: ["36-proverbs-ecclesiastes/361-intro-proverbs", "Introduction to Proverbs — “The Lord Giveth Wisdom”"],
+      110: ["36-proverbs-ecclesiastes/362-proverbs-3", "Proverbs 3 — “Trust in the Lord”"],
+      111: ["36-proverbs-ecclesiastes/363-ecclesiastes", "Ecclesiastes — “God Shall Bring Every Work into Judgment”"],
+      112: ["36-proverbs-ecclesiastes/364-assess-your-learning-7", "Assess Your Learning 7 — Job–Ecclesiastes"],
+      113: ["37-isaiah-1-12/371-intro-to-isaiah", "Introduction to Isaiah — “Great are the words of Isaiah”"],
+      114: ["37-isaiah-1-12/372-isaiah-1", "Isaiah 1 — “Though Your Sins Be as Scarlet…”"],
+      115: ["37-isaiah-1-12/373-isaiah-5", "Isaiah 5 — “Woe unto Them Who Call Evil Good…”"],
+      116: ["37-isaiah-1-12/374-isaiah-11-12", "Isaiah 11–12 — “An Ensign for the Nations”"],
+      117: ["38-isaiah-13-35/381-isaiah-25", "Isaiah 25 — Waiting for the Lord"],
+      118: ["38-isaiah-13-35/382-isaiah-29", "Isaiah 29 — “A Marvellous Work and a Wonder”"],
+      119: ["39-isaiah-40-49/391-isaiah-40-43", "Isaiah 40–43 — God Comforts His People"],
+      120: ["39-isaiah-40-49/392-isaiah-44-47", "Isaiah 44–47 — “Beside Me There Is No God”"],
+      121: ["39-isaiah-40-49/393-isaiah-49", "Isaiah 49 — “I Have Graven Thee upon the Palms of My Hands”"],
+      122: ["39-isaiah-40-49/394-doctrinal-mastery-practice-8", "Doctrinal Mastery Practice 8"],
+      123: ["40-isaiah-50-57/401-isaiah-51-52", "Isaiah 51–52 — “Hearken unto Me”"],
+      124: ["40-isaiah-50-57/402-isaiah-53", "Isaiah 53 — Jesus Christ Has “Borne Our Griefs…”"],
+      125: ["40-isaiah-50-57/403-isaiah-54", "Isaiah 54 — “With Great Mercies Will I Gather Thee”"],
+      126: ["41-isaiah-58-66/411-isaiah-58-1-12", "Isaiah 58:1–12 — The Power of Fasting and Prayer"],
+      127: ["41-isaiah-58-66/412-isaiah-58-13-14", "Isaiah 58:13–14 — “Call the Sabbath a Delight”"],
+      128: ["41-isaiah-58-66/413-isaiah-61", "Isaiah 61 — The Mission of Jesus the Messiah"],
+      130: ["42-jeremiah-1-20/421-jeremiah-1", "Jeremiah 1 — “Before I Formed Thee… I Ordained Thee”"],
+      131: ["42-jeremiah-1-20/422-jeremiah-2-3", "Jeremiah 2–3 — “Return… for I Am Merciful”"],
+      132: ["42-jeremiah-1-20/423-jeremiah-16", "Jeremiah 16 — “I Will Bring Them Again”"],
+      133: ["42-jeremiah-1-20/424-assess-your-learning-8", "Assess Your Learning 8 — Isaiah–Jeremiah 20"],
+      134: ["43-jeremiah-lamentations/431-jeremiah-31", "Jeremiah 31 — He Will Write His Law upon Our Hearts"],
+      135: ["43-jeremiah-lamentations/432-jeremiah-36", "Jeremiah 36 — The Word of God"],
+      136: ["43-jeremiah-lamentations/433-lamentations", "Lamentations 1; 3 — “His Compassions Fail Not”"],
+      137: ["43-jeremiah-lamentations/434-doctrinal-mastery-practice-9", "Doctrinal Mastery Practice 9"],
+      138: ["44-ezekiel/441-ezekiel-1-3-33", "Ezekiel 1–3; 33 — “I Have Made Thee a Watchman”"],
+      139: ["44-ezekiel/442-ezekiel-34", "Ezekiel 34 — “He Shall Be Their Shepherd”"],
+      140: ["44-ezekiel/443-ezekiel-37", "Ezekiel 37 — The Bible and the Book of Mormon Testify of Jesus Christ"],
+      141: ["44-ezekiel/444-ezekiel-47", "Ezekiel 47 — Blessings of the Temple"],
+      142: ["45-daniel/451-daniel-1", "Daniel 1 — “Daniel… Would Not Defile Himself”"],
+      143: ["45-daniel/452-daniel-2", "Daniel 2 — “A Kingdom, Which Shall Never Be Destroyed”"],
+      144: ["45-daniel/453-daniel-3", "Daniel 3 — “Our God… Is Able to Deliver Us… But If Not”"],
+      145: ["45-daniel/454-daniel-6", "Daniel 6 — Finding Gospel Truths in the Scriptures"],
+      146: ["46-hosea-joel/461-hosea", "Hosea — The Love and Mercy of the Lord"],
+      147: ["46-hosea-joel/462-joel", "Joel — “I Will Pour Out My Spirit”"],
+      148: ["46-hosea-joel/463-assess-your-learning-9", "Assess Your Learning 9 — Jeremiah–Joel"],
+      149: ["47-amos-jonah/471-amos-3-7", "Amos 3; 7 — The Lord Reveals Truth through His Prophets"],
+      150: ["47-amos-jonah/472-amos-8", "Amos 8 — Overcoming Spiritual Hunger"],
+      151: ["47-amos-jonah/473-jonah", "Jonah — “Thou Art a Gracious God, and Merciful”"],
+      152: ["48-micah-zephaniah/481-micah", "Micah — “What Doth the Lord Require of Thee?”"],
+      153: ["48-micah-zephaniah/482-habakkuk", "Habakkuk — Waiting for Answers to Our Sincere Questions"],
+      154: ["48-micah-zephaniah/483-doctrinal-mastery-practice-10", "Doctrinal Mastery Practice 10"],
+      155: ["49-haggai-zechariah/491-haggai", "Haggai — “Consider Your Ways”"],
+      156: ["49-haggai-zechariah/492-zechariah-1-8", "Zechariah 1–8 — “Turn Ye unto Me”"],
+      157: ["49-haggai-zechariah/493-zechariah-10-14", "Zechariah 10–14 — “The Day of the Lord Cometh”"],
+      158: ["50-malachi/501-malachi-3", "Malachi 3 — Paying Tithing Opens the Windows of Heaven"],
+      159: ["50-malachi/502-malachi-4", "Malachi 4 — Sealing Power"],
+      184: ["65-physical-and-emotional-health/654-managing-stress-and-anxiety", "Managing Stress and Anxiety"],
+      187: ["65-physical-and-emotional-health/657-developing-healthy-habits", "Developing Healthy Habits"],
+      188: ["66-future-education-and-employment/661-importance-of-education", "The Importance of Education"],
+      189: ["66-future-education-and-employment/662-education-for-the-whole-soul", "Education for the Whole Soul"],
+      190: ["66-future-education-and-employment/663-overcoming-obstacles-to-furthering-education", "Overcoming Obstacles to Furthering Education"],
+      191: ["66-future-education-and-employment/664-finding-a-mentor", "Finding a Mentor"],
+      192: ["67-succeed-in-school/671-involving-the-lord", "Involving the Lord in Your Learning"],
+      193: ["67-succeed-in-school/672-taking-responsibility-for-your-learning", "Taking Responsibility for Your Learning"],
+      194: ["67-succeed-in-school/673-organizing-tasks-and-priorities", "Organizing Tasks and Priorities"],
+      195: ["67-succeed-in-school/674-overcoming-procrastination", "Overcoming Procrastination"],
+      196: ["68-missionary-preparation/681-covenant-responsibility-to-share-the-gospel", "Our Covenant Responsibility to Share the Gospel"],
+      197: ["68-missionary-preparation/682-sharing-the-gospel-in-natural-ways", "Sharing the Gospel in Natural Ways"],
+      198: ["68-missionary-preparation/683-choosing-to-serve-a-mission", "Choosing to Serve a Mission"],
+      199: ["68-missionary-preparation/684-role-of-the-holy-ghost", "The Role of the Holy Ghost in Missionary Work"],
+      200: ["68-missionary-preparation/685-importance-of-obedience", "The Importance of Obedience in Bringing Others to Christ"],
+      201: ["69-temple-preparation/691-christ-in-temple-worship", "Jesus Christ Is at the Center of All Temple Worship"],
+      202: ["69-temple-preparation/692-laws-of-obedience", "Temple Covenants — Laws of Obedience and Sacrifice"],
+      203: ["69-temple-preparation/693-preparing-to-enter-worthily", "Preparing to Enter the Temple Worthily"],
+      204: ["69-temple-preparation/694-participating-in-temple-and-family-history", "Temple and Family History Work"],
+      205: ["70-teachings-of-church-leaders/701-preparing-for-general-conference", "Preparing for General Conference"],
+      206: ["70-teachings-of-church-leaders/702-studying-the-messages", "Studying the Messages of the Lord’s Servants"],
+      208: ["70-teachings-of-church-leaders/704-teachings-of-church-leaders-02", "Teachings of Church Leaders 2 (Hope of Israel)"]
+    };
+
+    // Weeks of schedule data from the class CSV
+    const WEEKS = [
+      {
+        id: "aug",
+        cfm: "Job 1–3; 12–14; 19; 21–24; 38–40; 42",
+        days: [
+          { date: "2026-08-10", type: "noschool", title: "No School", notes: "" },
+          { date: "2026-08-11", type: "noschool", title: "No Seminary (1st day of school)", notes: "" },
+          { date: "2026-08-12", type: "noschool", title: "No Seminary (1st day of school)", notes: "" },
+          { date: "2026-08-13", type: "scripture", lessons: [99], notes: "Also see Job 14; 19 (#98)", extra: [98] },
+          { date: "2026-08-14", type: "event", title: "OT Part 2 / Summer highlights / Breakfast", notes: "Please have your class in the chapel at 6:25 a.m." }
+        ]
+      },
+      {
+        cfm: "Psalms 1–2; 8; 19–33; 40; 46",
+        days: [
+          { date: "2026-08-17", type: "scripture", lessons: [100] },
+          { date: "2026-08-18", type: "scripture", lessons: [101] },
+          { date: "2026-08-19", type: "scripture", lessons: [102] },
+          { date: "2026-08-20", type: "scripture", lessons: [103] },
+          { date: "2026-08-21", type: "lifeprep", lessons: [187] }
+        ]
+      },
+      {
+        cfm: "Psalms 49–51; 61–66; 69–72; 77–78; 85–86",
+        days: [
+          { date: "2026-08-24", type: "scripture", lessons: [104] },
+          { date: "2026-08-25", type: "lifeprep", lessons: [188] },
+          { date: "2026-08-26", type: "scripture", lessons: [105] },
+          { date: "2026-08-27", type: "lifeprep", lessons: [189] },
+          { date: "2026-08-28", type: "mastery", lessons: [106] }
+        ]
+      },
+      {
+        id: "sep",
+        cfm: "Psalms 102–103; 110; 116–119; 127–128; 135–139; 146–150",
+        days: [
+          { date: "2026-08-31", type: "scripture", lessons: [107] },
+          { date: "2026-09-01", type: "lifeprep", lessons: [184] },
+          { date: "2026-09-02", type: "scripture", lessons: [108] },
+          { date: "2026-09-03", type: "scripture", title: "Psalms 127; 139; 149–150", notes: "See additional content in lesson #108", lessons: [108] },
+          { date: "2026-09-04", type: "lifeprep", lessons: [190] }
+        ]
+      },
+      {
+        cfm: "Proverbs 1–4; 15–16; 22; 31; Ecclesiastes 1–3; 11–12",
+        days: [
+          { date: "2026-09-07", type: "noschool", title: "No School (Labor Day)" },
+          { date: "2026-09-08", type: "scripture", lessons: [109] },
+          { date: "2026-09-09", type: "scripture", lessons: [110] },
+          { date: "2026-09-10", type: "scripture", lessons: [111] },
+          { date: "2026-09-11", type: "assess", lessons: [112], notes: "Each student needs to attend one Assess Your Learning this semester for credit." }
+        ]
+      },
+      {
+        cfm: "Isaiah 1–12",
+        days: [
+          { date: "2026-09-14", type: "scripture", lessons: [113] },
+          { date: "2026-09-15", type: "scripture", lessons: [114] },
+          { date: "2026-09-16", type: "scripture", lessons: [115] },
+          { date: "2026-09-17", type: "lifeprep", lessons: [191] },
+          { date: "2026-09-18", type: "scripture", lessons: [116] }
+        ]
+      },
+      {
+        cfm: "Isaiah 13–14; 22; 24–30; 35",
+        days: [
+          { date: "2026-09-21", type: "lifeprep", lessons: [192] },
+          { date: "2026-09-22", type: "scripture", lessons: [117] },
+          { date: "2026-09-23", type: "lifeprep", lessons: [193] },
+          { date: "2026-09-24", type: "scripture", lessons: [118] },
+          { date: "2026-09-25", type: "lifeprep", lessons: [194] }
+        ]
+      },
+      {
+        id: "oct",
+        cfm: "Isaiah 40–49",
+        days: [
+          { date: "2026-09-28", type: "scripture", lessons: [119] },
+          { date: "2026-09-29", type: "scripture", lessons: [120] },
+          { date: "2026-09-30", type: "scripture", lessons: [121] },
+          { date: "2026-10-01", type: "mastery", lessons: [122] },
+          { date: "2026-10-02", type: "lifeprep", lessons: [205] }
+        ]
+      },
+      {
+        cfm: "Isaiah 50–57",
+        days: [
+          { date: "2026-10-05", type: "lifeprep", lessons: [206] },
+          { date: "2026-10-06", type: "scripture", lessons: [123] },
+          { date: "2026-10-07", type: "scripture", lessons: [124] },
+          { date: "2026-10-08", type: "scripture", lessons: [125] },
+          { date: "2026-10-09", type: "lifeprep", lessons: [195] }
+        ]
+      },
+      {
+        cfm: "Isaiah 58–66",
+        days: [
+          { date: "2026-10-12", type: "scripture", lessons: [126] },
+          { date: "2026-10-13", type: "scripture", lessons: [127] },
+          { date: "2026-10-14", type: "scripture", lessons: [128], extra: [196], notes: "Also Life Prep #196: Responsibility to Share the Gospel" },
+          { date: "2026-10-15", type: "noschool", title: "No Seminary (Fall Break)" },
+          { date: "2026-10-16", type: "noschool", title: "No Seminary (Fall Break)" }
+        ]
+      },
+      {
+        cfm: "Jeremiah 1–3; 7; 16–18; 20",
+        days: [
+          { date: "2026-10-19", type: "scripture", lessons: [130] },
+          { date: "2026-10-20", type: "lifeprep", lessons: [197] },
+          { date: "2026-10-21", type: "scripture", lessons: [131] },
+          { date: "2026-10-22", type: "scripture", lessons: [132] },
+          { date: "2026-10-23", type: "assess", lessons: [133], notes: "Each student needs to attend one Assess Your Learning this semester for credit." }
+        ]
+      },
+      {
+        cfm: "Jeremiah 31–33; 36–38; Lamentations 1; 3",
+        days: [
+          { date: "2026-10-26", type: "scripture", lessons: [134] },
+          { date: "2026-10-27", type: "lifeprep", lessons: [198] },
+          { date: "2026-10-28", type: "scripture", lessons: [135] },
+          { date: "2026-10-29", type: "scripture", lessons: [136] },
+          { date: "2026-10-30", type: "mastery", lessons: [137] }
+        ]
+      },
+      {
+        id: "nov",
+        cfm: "Ezekiel 1–3; 33–34; 36–37; 47",
+        days: [
+          { date: "2026-11-02", type: "scripture", lessons: [138] },
+          { date: "2026-11-03", type: "scripture", lessons: [139] },
+          { date: "2026-11-04", type: "lifeprep", lessons: [199] },
+          { date: "2026-11-05", type: "scripture", lessons: [140] },
+          { date: "2026-11-06", type: "scripture", lessons: [141] }
+        ]
+      },
+      {
+        cfm: "Daniel 1–7",
+        days: [
+          { date: "2026-11-09", type: "lifeprep", lessons: [200] },
+          { date: "2026-11-10", type: "scripture", lessons: [142] },
+          { date: "2026-11-11", type: "scripture", lessons: [143] },
+          { date: "2026-11-12", type: "scripture", lessons: [144] },
+          { date: "2026-11-13", type: "scripture", lessons: [145] }
+        ]
+      },
+      {
+        cfm: "Hosea 1–6; 10–14; Joel",
+        days: [
+          { date: "2026-11-16", type: "lifeprep", lessons: [201] },
+          { date: "2026-11-17", type: "scripture", lessons: [146] },
+          { date: "2026-11-18", type: "scripture", lessons: [147] },
+          { date: "2026-11-19", type: "assess", lessons: [148], notes: "Each student needs to attend one Assess Your Learning this semester for credit." },
+          { date: "2026-11-20", type: "scripture", lessons: [149, 150], notes: "Combined Amos lessons (#149–150)" }
+        ]
+      },
+      {
+        cfm: "Amos; Obadiah; Jonah",
+        days: [
+          { date: "2026-11-23", type: "noschool", title: "Thanksgiving Break (No School)" },
+          { date: "2026-11-24", type: "noschool", title: "Thanksgiving Break" },
+          { date: "2026-11-25", type: "noschool", title: "Thanksgiving Break" },
+          { date: "2026-11-26", type: "noschool", title: "Thanksgiving Break" },
+          { date: "2026-11-27", type: "noschool", title: "Thanksgiving Break" }
+        ]
+      },
+      {
+        id: "dec",
+        cfm: "Micah; Nahum; Habakkuk; Zephaniah",
+        days: [
+          { date: "2026-11-30", type: "scripture", lessons: [151] },
+          { date: "2026-12-01", type: "lifeprep", lessons: [202] },
+          { date: "2026-12-02", type: "scripture", lessons: [152] },
+          { date: "2026-12-03", type: "scripture", lessons: [153] },
+          { date: "2026-12-04", type: "mastery", lessons: [154] }
+        ]
+      },
+      {
+        cfm: "Haggai; Zechariah 1–4; 7–14",
+        days: [
+          { date: "2026-12-07", type: "lifeprep", lessons: [203] },
+          { date: "2026-12-08", type: "scripture", lessons: [155] },
+          { date: "2026-12-09", type: "scripture", lessons: [156] },
+          { date: "2026-12-10", type: "scripture", lessons: [157], notes: "Pacing guide: Zechariah 7–14" },
+          { date: "2026-12-11", type: "lifeprep", lessons: [204] }
+        ]
+      },
+      {
+        cfm: "Malachi",
+        days: [
+          { date: "2026-12-14", type: "lifeprep", lessons: [208] },
+          { date: "2026-12-15", type: "scripture", lessons: [158, 159] },
+          { date: "2026-12-16", type: "noschool", title: "No Seminary" },
+          { date: "2026-12-17", type: "noschool", title: "No Seminary" },
+          { date: "2026-12-18", type: "noschool", title: "No Seminary" }
+        ]
+      }
+    ];
+
+    function lessonUrl(num) {
+      const entry = LESSONS[num];
+      if (!entry) return null;
+      return `${BASE}/${entry[0]}${q}`;
+    }
+
+    function lessonTitle(num) {
+      return LESSONS[num] ? LESSONS[num][1] : `Lesson ${num}`;
+    }
+
+    function badgeFor(type) {
+      if (type === "lifeprep") return ['lifeprep', 'Life Prep'];
+      if (type === "assess") return ['assess', 'Assessment'];
+      if (type === "mastery") return ['mastery', 'Mastery'];
+      if (type === "noschool" || type === "event") return ['event', type === "event" ? "Special" : "No class"];
+      return ['scripture', 'Scripture'];
+    }
+
+    function formatDate(iso) {
+      const d = new Date(iso + "T12:00:00");
+      const dow = d.toLocaleDateString("en-US", { weekday: "short" });
+      const label = d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+      return { dow, label };
+    }
+
+    function rowClass(type) {
+      if (type === "noschool" || type === "event") return "noschool";
+      if (type === "lifeprep") return "lifeprep";
+      if (type === "assess" || type === "mastery") return "assess";
+      return "scripture";
+    }
+
+    function filterKey(type) {
+      if (type === "lifeprep") return "lifeprep";
+      if (type === "assess" || type === "mastery") return "assess";
+      if (type === "noschool" || type === "event") return "noschool";
+      return "scripture";
+    }
+
+    function renderLessonLinks(day) {
+      const nums = [];
+      if (day.lessons) nums.push(...day.lessons);
+      if (day.extra) nums.push(...day.extra);
+      if (!nums.length) {
+        return `<div class="plain-title">${escapeHtml(day.title || "—")}</div>`;
+      }
+      const unique = [...new Set(nums)];
+      return `<div class="lesson-list">${unique.map((n) => {
+        const url = lessonUrl(n);
+        const title = day.title && unique.length === 1 ? day.title : lessonTitle(n);
+        const label = `#${n} · ${title}`;
+        if (!url) return `<span class="plain-title">${escapeHtml(label)}</span>`;
+        return `<a class="lesson-link" href="${url}" target="_blank" rel="noopener noreferrer"><span class="arrow" aria-hidden="true">↗</span><span>${escapeHtml(label)}</span></a>`;
+      }).join("")}</div>`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function isToday(iso) {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      return iso === `${y}-${m}-${d}`;
+    }
+
+    function weekDateRange(days) {
+      if (!days.length) return "";
+      const a = formatDate(days[0].date).label;
+      const b = formatDate(days[days.length - 1].date).label;
+      return a === b ? a : `${a} – ${b}`;
+    }
+
+    function render() {
+      const root = document.getElementById("weeks");
+      root.innerHTML = WEEKS.map((week) => {
+        const monthId = week.id ? ` id="${week.id}"` : "";
+        const rows = week.days.map((day) => {
+          const { dow, label } = formatDate(day.date);
+          const [badgeClass, badgeText] = badgeFor(day.type);
+          const today = isToday(day.date) ? " today" : "";
+          const fkey = filterKey(day.type);
+          const notes = day.notes || "";
+          return `
+            <tr class="${rowClass(day.type)}${today}" data-filter="${fkey}" data-date="${day.date}">
+              <td class="date-cell">
+                <span class="dow">${dow}</span>
+                <span class="date-num">${label}</span>
+              </td>
+              <td>
+                <span class="badge ${badgeClass}">${badgeText}</span>
+                ${renderLessonLinks(day)}
+                ${notes ? `<div class="notes-mobile">${escapeHtml(notes)}</div>` : ""}
+              </td>
+              <td class="notes">${escapeHtml(notes)}</td>
+            </tr>`;
+        }).join("");
+
+        return `
+          <section class="week"${monthId}>
+            <div class="week-head">
+              <h3>Come, Follow Me: ${escapeHtml(week.cfm)}</h3>
+              <div class="week-range">${weekDateRange(week.days)}</div>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Date</th>
+                  <th scope="col">What we’re learning</th>
+                  <th scope="col">Notes for parents</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </section>`;
+      }).join("");
+    }
+
+    function applyFilter(key) {
+      document.querySelectorAll("#weeks tr[data-filter]").forEach((row) => {
+        if (key === "all") {
+          row.style.display = "";
+          return;
+        }
+        // When filtering scripture/lifeprep/assess, hide noschool rows
+        row.style.display = row.dataset.filter === key ? "" : "none";
+      });
+
+      // Hide week sections that have no visible rows
+      document.querySelectorAll("#weeks .week").forEach((week) => {
+        const visible = [...week.querySelectorAll("tbody tr")].some((r) => r.style.display !== "none");
+        week.style.display = visible ? "" : "none";
+      });
+    }
+
+    document.querySelectorAll(".chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        applyFilter(chip.dataset.filter);
+      });
+    });
+
+    render();
+
+    // Scroll to today if present
+    const todayRow = document.querySelector("tr.today");
+    if (todayRow) {
+      setTimeout(() => todayRow.scrollIntoView({ behavior: "smooth", block: "center" }), 250);
+    }
+  </script>
+</body>
+</html>
