@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fall 2026 Seminary Pacing Guide · For Parents</title>
-  <meta name="description" content="Parent-friendly Fall 2026 Old Testament Seminary pacing guide with links to each lesson in the Student Manual." />
+  <title>Spring 2027 Seminary Pacing Guide · For Parents</title>
+  <meta name="description" content="Parent-friendly Spring 2027 New Testament Seminary pacing guide with links to each lesson in the Student Manual." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
@@ -413,30 +413,88 @@
     @media (min-width: 721px) {
       .notes-mobile { display: none; }
     }
+    /* Readability and clear no-class days */
+    h1 { max-width: 26ch; }
+    header.hero .eyebrow { color: #e3c98f; }
+    .week, #schedule { scroll-margin-top: 5rem; }
+    table { table-layout: fixed; }
+    th:nth-child(1) { width: 8.5rem; }
+    th:nth-child(3) { width: 32%; }
+    td { overflow-wrap: anywhere; }
+    th { white-space: nowrap; }
+    .week-head h3 { overflow-wrap: anywhere; min-width: 0; }
+    .notes { color: #465260; font-size: 0.96rem; line-height: 1.55; }
+    .badge { display: block; width: fit-content; margin: 0 0 0.35rem; }
+    .lesson-link, .plain-title { font-size: 1.03rem; line-height: 1.4; }
+    tr.noschool { background: #eeece8; }
+    tr.noschool td:first-child { box-shadow: inset 4px 0 0 #8a8276; }
+    tr.noschool .plain-title { color: #443f38; }
+    .badge.noschool { background: #ddd8cf; color: #403a32; }
+    .dot.noschool { background: #a39c90; }
+    tr.today { background: var(--today); }
+    a:focus-visible, button:focus-visible { outline: 3px solid #c4a35a; outline-offset: 3px; }
+
+    @media (max-width: 720px) {
+      .wrap { padding: 0.65rem 0.65rem 2rem; }
+      header.hero { padding: 1.4rem 1.1rem; }
+      .eyebrow { color: #e3c98f; }
+      .panel { padding: 1rem; }
+      .jump {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        border-radius: 12px;
+        top: 0.25rem;
+      }
+      .jump a { flex: 1 0 auto; text-align: center; padding: 0.45rem 0.6rem; }
+      .week, #schedule { scroll-margin-top: 4rem; }
+      .week-head { padding: 0.8rem 0.85rem; }
+      th:nth-child(1) { width: 4.8rem; }
+      th, td { padding: 0.8rem 0.7rem; }
+      .date-cell { min-width: 0; white-space: normal; }
+      .date-num { font-size: 0.95rem; white-space: nowrap; }
+      .notes-mobile {
+        margin-top: 0.5rem;
+        padding-top: 0.4rem;
+        border-top: 1px solid rgba(11, 61, 92, 0.12);
+        color: #465260;
+        font-size: 0.9rem;
+      }
+      .lesson-link, .plain-title { font-size: 0.98rem; }
+      .legend { gap: 0.35rem 0.75rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn { transition: none; }
+      .btn:hover { transform: none; }
+    }
+    @media print {
+      .controls, .jump, .hero-actions { display: none; }
+      .week { break-inside: avoid; box-shadow: none; }
+    }
+
   </style>
 </head>
 <body>
   <div class="wrap">
     <header class="hero">
-      <div class="eyebrow">Old Testament Seminary · Fall 2026</div>
+      <div class="eyebrow">New Testament Seminary · Spring 2027</div>
       <h1>Pacing Guide for Parents</h1>
       <p>
-        See what your student is learning each day. Lesson titles link to the
-        <strong>Old Testament Seminary Student Manual (2026)</strong> so you can study along at home.
+        January 4 – May 7, 2027. See what your student is learning each day. Lesson titles link to the
+        <strong>New Testament Seminary Student Manual (2027)</strong> so you can study along at home.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-student-manual-2026?lang=eng" target="_blank" rel="noopener noreferrer">Open Student Manual</a>
+        <a class="btn btn-gold" href="https://www.churchofjesuschrist.org/study/manual/new-testament-seminary-student-manual-2027?lang=eng" target="_blank" rel="noopener noreferrer">Open Student Manual</a>
         <a class="btn btn-outline" href="#schedule">Jump to schedule</a>
+        <a class="btn btn-outline" href="pacing-guide-spring-2027.csv" download>Download CSV</a>
       </div>
     </header>
 
     <section class="panel">
       <h2>How to use this guide</h2>
       <ul>
-        <li>Blue rows are scripture lessons. Gold rows are Life Preparation lessons. Green rows are assessments.</li>
+        <li>Blue rows are scripture lessons. Gold rows are Life Preparation lessons. Green rows are assessments. Gray rows are days with no class.</li>
         <li>Tap a lesson title to open that exact lesson in the Church’s Student Manual.</li>
-        <li>Life Preparation lessons (#184–208) may be taught in a flexible order; this calendar shows the planned sequence for our class.</li>
-        <li>Students need to attend <strong>at least one “Assess Your Learning”</strong> day during the semester for credit.</li>
         <li>We follow the Bentonville school district calendar for vacations and snow days.</li>
       </ul>
     </section>
@@ -444,25 +502,27 @@
     <section class="panel">
       <h2>Semester calendar</h2>
       <p>
-        <strong>Term 1:</strong> August 13 (Thursday) – December 15 (Tuesday), tentative on exam schedule<br />
-        <strong>Term 2:</strong> January 5 (Tuesday) – May 7 (Friday), tentative depending on senior last day
+        <strong>Spring 2027:</strong> January 5 (Tuesday) – May 7 (Friday), tentative depending on senior last day<br />
+        <strong>January 4 (Monday):</strong> First day of school – No Seminary<br />
+        <strong>No school:</strong> January 18, February 15, March 22–26 (Spring Break), and April 23
       </p>
     </section>
 
     <nav class="jump" aria-label="Jump to month">
-      <a href="#aug">August</a>
-      <a href="#sep">September</a>
-      <a href="#oct">October</a>
-      <a href="#nov">November</a>
-      <a href="#dec">December</a>
+      <a href="#jan">January</a>
+      <a href="#feb">February</a>
+      <a href="#mar">March</a>
+      <a href="#apr">April</a>
+      <a href="#may">May</a>
     </nav>
 
     <div class="controls" id="schedule">
       <div class="filters" role="group" aria-label="Filter schedule">
-        <button type="button" class="chip active" data-filter="all">All days</button>
-        <button type="button" class="chip" data-filter="scripture">Scripture</button>
-        <button type="button" class="chip" data-filter="lifeprep">Life Prep</button>
-        <button type="button" class="chip" data-filter="assess">Assessments</button>
+        <button type="button" class="chip active" data-filter="all" aria-pressed="true">All days</button>
+        <button type="button" class="chip" data-filter="scripture" aria-pressed="false">Scripture</button>
+        <button type="button" class="chip" data-filter="lifeprep" aria-pressed="false">Life Prep</button>
+        <button type="button" class="chip" data-filter="assess" aria-pressed="false">Assessments</button>
+        <button type="button" class="chip" data-filter="noschool" aria-pressed="false">No class</button>
       </div>
       <div class="legend" aria-hidden="true">
         <span><i class="dot scripture"></i> Scripture</span>
@@ -476,298 +536,283 @@
 
     <footer>
       <p>
-        Based on the Fall 2026 class pacing guide · Lessons link to the
-        <a href="https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-student-manual-2026?lang=eng" target="_blank" rel="noopener noreferrer">Old Testament Seminary Student Manual (2026)</a>
+        Based on the Spring 2027 class pacing guide · Lessons link to the
+        <a href="https://www.churchofjesuschrist.org/study/manual/new-testament-seminary-student-manual-2027?lang=eng" target="_blank" rel="noopener noreferrer">New Testament Seminary Student Manual (2027)</a>
       </p>
       <p style="margin-top:0.35rem;">Content © The Church of Jesus Christ of Latter-day Saints · Local pacing for classroom use</p>
     </footer>
   </div>
 
   <script>
-    const BASE = "https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-student-manual-2026";
+    const BASE = "https://www.churchofjesuschrist.org/study/manual/new-testament-seminary-student-manual-2027";
     const q = "?lang=eng";
 
     const LESSONS = {
-      98:  ["32-job/322-job-14-19", "Job 14; 19 — “I Know That My Redeemer Liveth”"],
-      99:  ["32-job/323-job-21-42", "Job 21–24; 38–40; 42 — Seeing Trials with an Eternal Perspective"],
-      100: ["33-psalms-1-46/331-intro-to-pslams-1", "Introduction to Psalms, Part 1 — Prophecies of Jesus Christ"],
-      101: ["33-psalms-1-46/332-intro-to-pslams-2", "Introduction to Psalms, Part 2 — Worship the Lord and Praise His Name"],
-      102: ["33-psalms-1-46/333-psalm-23", "Psalm 23 — “The Lord Is My Shepherd”"],
-      103: ["33-psalms-1-46/334-psalm-24", "Psalm 24 — “Who Shall Ascend into the Hill of the Lord?”"],
-      104: ["34-psalms-49-86/341-psalm-51", "Psalm 51 — “Cleanse Me from My Sin”"],
-      105: ["34-psalms-49-86/342-psalm-61-86", "Psalms 61–86 — “Give Ear to My Prayer, O God”"],
-      106: ["34-psalms-49-86/343-doctrinal-mastery-practice-7", "Doctrinal Mastery Practice 7"],
-      107: ["35-psalms-102-150/351-psalm-119", "Psalm 119 — “I Love Thy Commandments Above Gold”"],
-      108: ["35-psalms-102-150/352-psalm-136", "Psalm 136 — “O Give Thanks unto the Lord”"],
-      109: ["36-proverbs-ecclesiastes/361-intro-proverbs", "Introduction to Proverbs — “The Lord Giveth Wisdom”"],
-      110: ["36-proverbs-ecclesiastes/362-proverbs-3", "Proverbs 3 — “Trust in the Lord”"],
-      111: ["36-proverbs-ecclesiastes/363-ecclesiastes", "Ecclesiastes — “God Shall Bring Every Work into Judgment”"],
-      112: ["36-proverbs-ecclesiastes/364-assess-your-learning-7", "Assess Your Learning 7 — Job–Ecclesiastes"],
-      113: ["37-isaiah-1-12/371-intro-to-isaiah", "Introduction to Isaiah — “Great are the words of Isaiah”"],
-      114: ["37-isaiah-1-12/372-isaiah-1", "Isaiah 1 — “Though Your Sins Be as Scarlet…”"],
-      115: ["37-isaiah-1-12/373-isaiah-5", "Isaiah 5 — “Woe unto Them Who Call Evil Good…”"],
-      116: ["37-isaiah-1-12/374-isaiah-11-12", "Isaiah 11–12 — “An Ensign for the Nations”"],
-      117: ["38-isaiah-13-35/381-isaiah-25", "Isaiah 25 — Waiting for the Lord"],
-      118: ["38-isaiah-13-35/382-isaiah-29", "Isaiah 29 — “A Marvellous Work and a Wonder”"],
-      119: ["39-isaiah-40-49/391-isaiah-40-43", "Isaiah 40–43 — God Comforts His People"],
-      120: ["39-isaiah-40-49/392-isaiah-44-47", "Isaiah 44–47 — “Beside Me There Is No God”"],
-      121: ["39-isaiah-40-49/393-isaiah-49", "Isaiah 49 — “I Have Graven Thee upon the Palms of My Hands”"],
-      122: ["39-isaiah-40-49/394-doctrinal-mastery-practice-8", "Doctrinal Mastery Practice 8"],
-      123: ["40-isaiah-50-57/401-isaiah-51-52", "Isaiah 51–52 — “Hearken unto Me”"],
-      124: ["40-isaiah-50-57/402-isaiah-53", "Isaiah 53 — Jesus Christ Has “Borne Our Griefs…”"],
-      125: ["40-isaiah-50-57/403-isaiah-54", "Isaiah 54 — “With Great Mercies Will I Gather Thee”"],
-      126: ["41-isaiah-58-66/411-isaiah-58-1-12", "Isaiah 58:1–12 — The Power of Fasting and Prayer"],
-      127: ["41-isaiah-58-66/412-isaiah-58-13-14", "Isaiah 58:13–14 — “Call the Sabbath a Delight”"],
-      128: ["41-isaiah-58-66/413-isaiah-61", "Isaiah 61 — The Mission of Jesus the Messiah"],
-      130: ["42-jeremiah-1-20/421-jeremiah-1", "Jeremiah 1 — “Before I Formed Thee… I Ordained Thee”"],
-      131: ["42-jeremiah-1-20/422-jeremiah-2-3", "Jeremiah 2–3 — “Return… for I Am Merciful”"],
-      132: ["42-jeremiah-1-20/423-jeremiah-16", "Jeremiah 16 — “I Will Bring Them Again”"],
-      133: ["42-jeremiah-1-20/424-assess-your-learning-8", "Assess Your Learning 8 — Isaiah–Jeremiah 20"],
-      134: ["43-jeremiah-lamentations/431-jeremiah-31", "Jeremiah 31 — He Will Write His Law upon Our Hearts"],
-      135: ["43-jeremiah-lamentations/432-jeremiah-36", "Jeremiah 36 — The Word of God"],
-      136: ["43-jeremiah-lamentations/433-lamentations", "Lamentations 1; 3 — “His Compassions Fail Not”"],
-      137: ["43-jeremiah-lamentations/434-doctrinal-mastery-practice-9", "Doctrinal Mastery Practice 9"],
-      138: ["44-ezekiel/441-ezekiel-1-3-33", "Ezekiel 1–3; 33 — “I Have Made Thee a Watchman”"],
-      139: ["44-ezekiel/442-ezekiel-34", "Ezekiel 34 — “He Shall Be Their Shepherd”"],
-      140: ["44-ezekiel/443-ezekiel-37", "Ezekiel 37 — The Bible and the Book of Mormon Testify of Jesus Christ"],
-      141: ["44-ezekiel/444-ezekiel-47", "Ezekiel 47 — Blessings of the Temple"],
-      142: ["45-daniel/451-daniel-1", "Daniel 1 — “Daniel… Would Not Defile Himself”"],
-      143: ["45-daniel/452-daniel-2", "Daniel 2 — “A Kingdom, Which Shall Never Be Destroyed”"],
-      144: ["45-daniel/453-daniel-3", "Daniel 3 — “Our God… Is Able to Deliver Us… But If Not”"],
-      145: ["45-daniel/454-daniel-6", "Daniel 6 — Finding Gospel Truths in the Scriptures"],
-      146: ["46-hosea-joel/461-hosea", "Hosea — The Love and Mercy of the Lord"],
-      147: ["46-hosea-joel/462-joel", "Joel — “I Will Pour Out My Spirit”"],
-      148: ["46-hosea-joel/463-assess-your-learning-9", "Assess Your Learning 9 — Jeremiah–Joel"],
-      149: ["47-amos-jonah/471-amos-3-7", "Amos 3; 7 — The Lord Reveals Truth through His Prophets"],
-      150: ["47-amos-jonah/472-amos-8", "Amos 8 — Overcoming Spiritual Hunger"],
-      151: ["47-amos-jonah/473-jonah", "Jonah — “Thou Art a Gracious God, and Merciful”"],
-      152: ["48-micah-zephaniah/481-micah", "Micah — “What Doth the Lord Require of Thee?”"],
-      153: ["48-micah-zephaniah/482-habakkuk", "Habakkuk — Waiting for Answers to Our Sincere Questions"],
-      154: ["48-micah-zephaniah/483-doctrinal-mastery-practice-10", "Doctrinal Mastery Practice 10"],
-      155: ["49-haggai-zechariah/491-haggai", "Haggai — “Consider Your Ways”"],
-      156: ["49-haggai-zechariah/492-zechariah-1-8", "Zechariah 1–8 — “Turn Ye unto Me”"],
-      157: ["49-haggai-zechariah/493-zechariah-10-14", "Zechariah 10–14 — “The Day of the Lord Cometh”"],
-      158: ["50-malachi/501-malachi-3", "Malachi 3 — Paying Tithing Opens the Windows of Heaven"],
-      159: ["50-malachi/502-malachi-4", "Malachi 4 — Sealing Power"],
-      184: ["65-physical-and-emotional-health/654-managing-stress-and-anxiety", "Managing Stress and Anxiety"],
-      187: ["65-physical-and-emotional-health/657-developing-healthy-habits", "Developing Healthy Habits"],
-      188: ["66-future-education-and-employment/661-importance-of-education", "The Importance of Education"],
-      189: ["66-future-education-and-employment/662-education-for-the-whole-soul", "Education for the Whole Soul"],
-      190: ["66-future-education-and-employment/663-overcoming-obstacles-to-furthering-education", "Overcoming Obstacles to Furthering Education"],
-      191: ["66-future-education-and-employment/664-finding-a-mentor", "Finding a Mentor"],
-      192: ["67-succeed-in-school/671-involving-the-lord", "Involving the Lord in Your Learning"],
-      193: ["67-succeed-in-school/672-taking-responsibility-for-your-learning", "Taking Responsibility for Your Learning"],
-      194: ["67-succeed-in-school/673-organizing-tasks-and-priorities", "Organizing Tasks and Priorities"],
-      195: ["67-succeed-in-school/674-overcoming-procrastination", "Overcoming Procrastination"],
-      196: ["68-missionary-preparation/681-covenant-responsibility-to-share-the-gospel", "Our Covenant Responsibility to Share the Gospel"],
-      197: ["68-missionary-preparation/682-sharing-the-gospel-in-natural-ways", "Sharing the Gospel in Natural Ways"],
-      198: ["68-missionary-preparation/683-choosing-to-serve-a-mission", "Choosing to Serve a Mission"],
-      199: ["68-missionary-preparation/684-role-of-the-holy-ghost", "The Role of the Holy Ghost in Missionary Work"],
-      200: ["68-missionary-preparation/685-importance-of-obedience", "The Importance of Obedience in Bringing Others to Christ"],
-      201: ["69-temple-preparation/691-christ-in-temple-worship", "Jesus Christ Is at the Center of All Temple Worship"],
-      202: ["69-temple-preparation/692-laws-of-obedience", "Temple Covenants — Laws of Obedience and Sacrifice"],
-      203: ["69-temple-preparation/693-preparing-to-enter-worthily", "Preparing to Enter the Temple Worthily"],
-      204: ["69-temple-preparation/694-participating-in-temple-and-family-history", "Temple and Family History Work"],
-      205: ["70-teachings-of-church-leaders/701-preparing-for-general-conference", "Preparing for General Conference"],
-      206: ["70-teachings-of-church-leaders/702-studying-the-messages", "Studying the Messages of the Lord’s Servants"],
-      208: ["70-teachings-of-church-leaders/704-teachings-of-church-leaders-02", "Teachings of Church Leaders 2 (Hope of Israel)"]
+      1: ["01-matthew-1-luke-1/011-introduction", "Introduction to the New Testament: Finding Answers in the Life and Teachings of Jesus Christ"],
+      4: ["02-matthew-2-luke-2/021-luke-2", "Luke 2:1–14: “Unto You Is Born This Day … a Saviour”"],
+      5: ["02-matthew-2-luke-2/022-luke-2-matthew-2", "Matthew 2:1–12; Luke 2:1–39: Testifying of the Savior"],
+      6: ["03-john-1/031-john-1", "John 1:1–16: A Witness of Jesus Christ"],
+      7: ["03-john-1/032-john-1", "John 1:35–51: “Come and See”"],
+      8: ["03-john-1/033-doctrinal-mastery", "Doctrinal Mastery Practice 1: Memorizing and Applying Principles of Acquiring Spiritual Knowledge"],
+      9: ["04-matthew-3-luke-3-mark-1/041-matthew-3-mark-1", "Matthew 3:1–12; Mark 1:1–8: Preparing Others to Follow Jesus Christ"],
+      10: ["04-matthew-3-luke-3-mark-1/042-luke-3", "Luke 3: “Bring Forth … Fruits Worthy of Repentance”"],
+      11: ["04-matthew-3-luke-3-mark-1/043-matthew-3", "Matthew 3:13–17: The Baptism of Jesus Christ"],
+      12: ["05-matthew-4-luke-4-5/051-matthew-4", "Matthew 4:1–11: “By Every Word … out of the Mouth of God”"],
+      13: ["05-matthew-4-luke-4-5/052-luke-5", "Luke 5:1–11: “They Forsook All, and Followed Him”"],
+      14: ["05-matthew-4-luke-4-5/053-assess-your-learning-1", "Assess Your Learning 1: Matthew 1–4; Mark 1; Luke 1–3; John 1"],
+      15: ["06-john-2-4/061-john-3", "John 3:1–13: “Born Again”"],
+      16: ["06-john-2-4/062-john-3", "John 3:14–17: “For God So Loved the World”"],
+      17: ["06-john-2-4/063-john-4", "John 4: “Sir, Give Me This Water, That I Thirst Not”"],
+      18: ["07-matthew-5-luke-6/071-matthew-4", "Matthew 5:1–12: The Beatitudes"],
+      19: ["07-matthew-5-luke-6/072-matthew-5", "Matthew 5:14–16: “Ye Are the Light of the World”"],
+      20: ["07-matthew-5-luke-6/073-matthew-5", "Matthew 5:17–48: The Higher Law"],
+      21: ["08-matthew-6-7/081-matthew-6", "Matthew 6:1–18: Our Motives as Disciples of Jesus Christ"],
+      22: ["08-matthew-6-7/082-matthew-6", "Matthew 6:19–34: “Seek Ye First the Kingdom of God”"],
+      23: ["08-matthew-6-7/083-matthew-7", "Matthew 7:1–5: “Judge Not Unrighteously, … but Judge Righteous Judgment”"],
+      24: ["08-matthew-6-7/084-doctrinal-mastery", "Doctrinal Mastery Practice 2: Understanding Doctrine and Acquiring Spiritual Knowledge"],
+      25: ["09-matthew-8-mark-2-4-luke-7/091-matthew-8-luke-7", "Matthew 8; Luke 7:11–17: The Miraculous Power of Jesus Christ"],
+      26: ["09-matthew-8-mark-2-4-luke-7/092-mark-2", "Mark 2:1–12: “Thy Sins Be Forgiven Thee”"],
+      27: ["09-matthew-8-mark-2-4-luke-7/093-luke-7", "Luke 7:36–50: “Thy Faith Hath Saved Thee”"],
+      28: ["10-matthew-9-10-mark-5-luke-9/101-mark-5", "Mark 5:24–34: “Thy Faith Hath Made Thee Whole”"],
+      29: ["10-matthew-9-10-mark-5-luke-9/102-mark-5", "Mark 5:21–24, 35–43: “Be Not Afraid, Only Believe”"],
+      30: ["10-matthew-9-10-mark-5-luke-9/103-matthew-9-10", "Matthew 9:36–38; 10: Jesus Called the Twelve Apostles"],
+      31: ["10-matthew-9-10-mark-5-luke-9/104-assess-your-learning-2", "Assess Your Learning 2: Matthew 5–10; Mark 2–5; Luke 6–9; John 2–4"],
+      32: ["11-matthew-11-12-luke-11/111-matthew-11", "Matthew 11:28–30: “Come unto Me, … and I Will Give You Rest”"],
+      33: ["11-matthew-11-12-luke-11/112-mark-2", "Mark 2:23–28; 3:1–6: “Do Good on the Sabbath”"],
+      34: ["11-matthew-11-12-luke-11/113-luke-11", "Luke 11:1–13: “Lord, Teach Us to Pray”"],
+      35: ["12-matthew-13-luke-8-13/121-matthew-13", "Matthew 13: Jesus Christ Taught Using Parables"],
+      36: ["12-matthew-13-luke-8-13/122-matthew-13", "Matthew 13:3–8, 18–23: “Hear Ye Therefore the Parable of the Sower”"],
+      37: ["12-matthew-13-luke-8-13/123-matthew-13", "Matthew 13:24–30, 36–43: The Parable of the Wheat and the Tares"],
+      38: ["13-matthew-14-mark-6-john-5-6/131-matthew-14-john-6", "Matthew 14:13–21; John 6:5–14: The Feeding of the 5,000"],
+      39: ["13-matthew-14-mark-6-john-5-6/132-matthew-14", "Matthew 14:22–33: “Lord, Save Me”"],
+      40: ["13-matthew-14-mark-6-john-5-6/133-john-5-8-matthew-11", "Matthew 11:27; John 5:19, 30; 8:18–28: Coming to Know Heavenly Father through Jesus Christ"],
+      41: ["13-matthew-14-mark-6-john-5-6/134-john-6", "John 6: “I Am the Bread of Life”"],
+      42: ["14-matthew-15-17-mark-7-9/141-matthew-16", "Matthew 16:13–18: “Thou Art the Christ”"],
+      43: ["14-matthew-15-17-mark-7-9/142-matthew-16-17", "Matthew 16:18–19; 17:1–7: “The Keys of the Kingdom of Heaven”"],
+      44: ["14-matthew-15-17-mark-7-9/143-doctrinal-mastery-practice-3", "Doctrinal Mastery Practice 3: Memorizing Scripture References and Applying Principles of Acquiring Spiritual Knowledge"],
+      45: ["15-matthew-18/151-matthew-18", "Matthew 18:21–35: Forgiving Others"],
+      46: ["15-matthew-18/152-luke-10", "Luke 10:25–37: The Good Samaritan"],
+      47: ["15-matthew-18/153-assess-your-learning-3", "Assess Your Learning 3: Matthew 11–18; Mark 6–9; Luke 8; 10–11; 13; John 5–6"],
+      48: ["16-john-7-10/161-john-7", "John 7: To Know the Truth for Yourself"],
+      49: ["16-john-7-10/162-john-8", "John 8: “Neither Do I Condemn Thee”"],
+      50: ["16-john-7-10/163-john-9", "John 9: A Man Born Blind"],
+      51: ["16-john-7-10/164-john-10", "John 10: “The Good Shepherd”"],
+      52: ["17-luke-12-17-john-11/171-luke-15-part-1", "Luke 15, Part 1: “Go After That Which Is Lost”"],
+      53: ["17-luke-12-17-john-11/172-luke-15-part-2", "Luke 15, Part 2: The Prodigal Son"],
+      54: ["17-luke-12-17-john-11/173-luke-17", "Luke 17:11–19: Giving Thanks to Heavenly Father and Jesus Christ"],
+      55: ["17-luke-12-17-john-11/174-john-11", "John 11: The Resurrection and the Life"],
+      56: ["18-matthew-19-20-luke-18/181-matthew-19", "Matthew 19:1–12: “They Twain Shall Be One Flesh”"],
+      57: ["18-matthew-19-20-luke-18/182-matthew-19", "Matthew 19:16–30; Mark 10:17–31: “What Lack I Yet?”"],
+      58: ["18-matthew-19-20-luke-18/183-matthew-20", "Matthew 20:1–16: The Laborers in the Vineyard"],
+      161: ["52-doctrinal-mastery-finding-answers/521-strenthening", "Strengthening Your Spiritual Foundation: Introduction to Doctrinal Mastery"],
+      162: ["52-doctrinal-mastery-finding-answers/522-seeking-personal-revelation", "Receiving Personal Revelation for My Questions: “We Can Ask Questions of Our Loving Heavenly Father”"],
+      163: ["52-doctrinal-mastery-finding-answers/523-acting-in-faith", "Acting in Faith to Find Answers: As We Do His Will, We Shall Know His Doctrine"],
+      166: ["53-scripture-study-skills/531-focusing-on-christ", "Focusing on Jesus Christ During Scripture Study: The Scriptures Testify of the Savior"],
+      167: ["53-scripture-study-skills/532-finding-gosepl-truths", "Finding Gospel Truths in the Scriptures: Learning to Identify Doctrines and Principles"],
+      171: ["54-for-the-strength-of-youth/541-for-the-strength-of-youth", "For the Strength of Youth: A Guide for Making Choices: Seeking Heavenly Father and Jesus Christ’s Guidance in Our Decisions"],
+      172: ["54-for-the-strength-of-youth/542-setting-goals", "Setting Goals: Seeking the Lord as We Work Toward Righteous Results"],
+      174: ["54-for-the-strength-of-youth/544-taking-charge-of-technology", "Taking Charge of Technology: Growing Closer to Christ in a Digital World"],
+      177: ["55-building-self-reliance/551-building-self-reliance", "Building Self-Reliance in the Lord’s Way: Providing for Our Spiritual and Temporal Needs"],
+      178: ["55-building-self-reliance/552-exercising-faith", "Exercising Faith in Jesus Christ to Build Self-Reliance: We Can Do All Things Through Christ"],
+      181: ["56-physical-and-emotional-health/561-building-emotional-strength", "Building Emotional Strength in the Lord: Jesus Christ Can Help Us Endure the Storms of Life"],
+      182: ["56-physical-and-emotional-health/562-caring-for-body", "Caring for Our Physical Bodies: “Ye Are the Temple of God”"],
+      188: ["57-preparing-for-future/571-importance-of-education", "The Importance of Education: The Value of Lifelong Learning"],
+      189: ["57-preparing-for-future/572-education-for-soul", "Education for the Whole Soul: Balancing Secular and Spiritual Learning"],
+      192: ["58-succeeding-in-school/581-involving-the-lord-in-learning", "Involving the Lord in Your Learning: The Lord Will Help You with Your Learning"],
+      193: ["58-succeeding-in-school/582-integrity-in-learning", "Integrity in Our Learning: Being Honest like Heavenly Father and Jesus Christ"],
+      196: ["59-missionary-preparation/591-sharing-the-gospel", "Sharing the Gospel out of Christlike Love: “Feed My Sheep”"],
+      197: ["59-missionary-preparation/592-love-share-invite", "Love, Share, and Invite: Accepting the Lord’s Invitation to Teach All Nations"],
+      201: ["60-temple-preparation/601-jesus-christ-is-the-center", "Jesus Christ Is the Center of All Temple Worship: “They Found Him in the Temple”"],
+      202: ["60-temple-preparation/602-ordinances-of-salvation", "The Ordinances of Salvation and Exaltation: The Power of Godliness in Our Lives"],
+      205: ["61-teachings-of-church-leaders/611-preparing-for-general-conference", "Preparing for General Conference: Hearing Personal Messages from the Savior"],
+      206: ["61-teachings-of-church-leaders/612-studying-the-messages", "Studying the Messages of the Lord’s Servants: Choosing to Gladly Receive Their Words"]
     };
 
     // Weeks of schedule data from the class CSV
     const WEEKS = [
       {
-        id: "aug",
-        cfm: "Job 1–3; 12–14; 19; 21–24; 38–40; 42",
+        id: "jan",
+        cfm: "Matthew 2; Luke 2",
         days: [
-          { date: "2026-08-10", type: "noschool", title: "No School", notes: "" },
-          { date: "2026-08-11", type: "noschool", title: "No Seminary (1st day of school)", notes: "" },
-          { date: "2026-08-12", type: "noschool", title: "No Seminary (1st day of school)", notes: "" },
-          { date: "2026-08-13", type: "scripture", lessons: [99], notes: "Also see Job 14; 19 (#98)", extra: [98] },
-          { date: "2026-08-14", type: "event", title: "OT Part 2 / Summer highlights / Breakfast", notes: "Please have your class in the chapel at 6:25 a.m." }
+          { date: "2027-01-04", type: "noschool", title: "First Day of School - No Seminary" },
+          { date: "2027-01-05", type: "scripture", lessons: [1] },
+          { date: "2027-01-06", type: "scripture", lessons: [4] },
+          { date: "2027-01-07", type: "scripture", lessons: [5] },
+          { date: "2027-01-08", type: "scripture", title: "Matthew 2:13–23; Luke 2:40–52", notes: "Scripture study — no separate lesson in the manual." }
         ]
       },
       {
-        cfm: "Psalms 1–2; 8; 19–33; 40; 46",
+        cfm: "John 1",
         days: [
-          { date: "2026-08-17", type: "scripture", lessons: [100] },
-          { date: "2026-08-18", type: "scripture", lessons: [101] },
-          { date: "2026-08-19", type: "scripture", lessons: [102] },
-          { date: "2026-08-20", type: "scripture", lessons: [103] },
-          { date: "2026-08-21", type: "lifeprep", lessons: [187] }
+          { date: "2027-01-11", type: "scripture", lessons: [6] },
+          { date: "2027-01-12", type: "lifeprep", lessons: [161], notes: "Possibly use John 1:17–34 with this study" },
+          { date: "2027-01-13", type: "scripture", lessons: [7] },
+          { date: "2027-01-14", type: "lifeprep", lessons: [166] },
+          { date: "2027-01-15", type: "mastery", lessons: [8] }
         ]
       },
       {
-        cfm: "Psalms 49–51; 61–66; 69–72; 77–78; 85–86",
+        cfm: "Matthew 3; Mark 1; Luke 3",
         days: [
-          { date: "2026-08-24", type: "scripture", lessons: [104] },
-          { date: "2026-08-25", type: "lifeprep", lessons: [188] },
-          { date: "2026-08-26", type: "scripture", lessons: [105] },
-          { date: "2026-08-27", type: "lifeprep", lessons: [189] },
-          { date: "2026-08-28", type: "mastery", lessons: [106] }
+          { date: "2027-01-18", type: "noschool", title: "No School" },
+          { date: "2027-01-19", type: "scripture", lessons: [9] },
+          { date: "2027-01-20", type: "lifeprep", lessons: [171] },
+          { date: "2027-01-21", type: "scripture", lessons: [10] },
+          { date: "2027-01-22", type: "scripture", lessons: [11] }
         ]
       },
       {
-        id: "sep",
-        cfm: "Psalms 102–103; 110; 116–119; 127–128; 135–139; 146–150",
+        cfm: "Matthew 4; Luke 4–5",
         days: [
-          { date: "2026-08-31", type: "scripture", lessons: [107] },
-          { date: "2026-09-01", type: "lifeprep", lessons: [184] },
-          { date: "2026-09-02", type: "scripture", lessons: [108] },
-          { date: "2026-09-03", type: "scripture", title: "Psalms 127; 139; 149–150", notes: "See additional content in lesson #108", lessons: [108] },
-          { date: "2026-09-04", type: "lifeprep", lessons: [190] }
+          { date: "2027-01-25", type: "lifeprep", lessons: [177] },
+          { date: "2027-01-26", type: "scripture", lessons: [12], notes: "Possibly also study Matthew 4:12–25" },
+          { date: "2027-01-27", type: "scripture", lessons: [13] },
+          { date: "2027-01-28", type: "lifeprep", lessons: [181] },
+          { date: "2027-01-29", type: "assess", lessons: [14], notes: "And/or study Luke 4:16–30" }
         ]
       },
       {
-        cfm: "Proverbs 1–4; 15–16; 22; 31; Ecclesiastes 1–3; 11–12",
+        id: "feb",
+        cfm: "John 2–4",
         days: [
-          { date: "2026-09-07", type: "noschool", title: "No School (Labor Day)" },
-          { date: "2026-09-08", type: "scripture", lessons: [109] },
-          { date: "2026-09-09", type: "scripture", lessons: [110] },
-          { date: "2026-09-10", type: "scripture", lessons: [111] },
-          { date: "2026-09-11", type: "assess", lessons: [112], notes: "Each student needs to attend one Assess Your Learning this semester for credit." }
+          { date: "2027-02-01", type: "scripture", lessons: [15] },
+          { date: "2027-02-02", type: "lifeprep", lessons: [188] },
+          { date: "2027-02-03", type: "scripture", lessons: [16], notes: "Possibly also study John 3:18–36" },
+          { date: "2027-02-04", type: "lifeprep", lessons: [192] },
+          { date: "2027-02-05", type: "scripture", lessons: [17] }
         ]
       },
       {
-        cfm: "Isaiah 1–12",
+        cfm: "Matthew 5; Luke 6",
         days: [
-          { date: "2026-09-14", type: "scripture", lessons: [113] },
-          { date: "2026-09-15", type: "scripture", lessons: [114] },
-          { date: "2026-09-16", type: "scripture", lessons: [115] },
-          { date: "2026-09-17", type: "lifeprep", lessons: [191] },
-          { date: "2026-09-18", type: "scripture", lessons: [116] }
+          { date: "2027-02-08", type: "lifeprep", lessons: [196] },
+          { date: "2027-02-09", type: "scripture", lessons: [18] },
+          { date: "2027-02-10", type: "scripture", lessons: [19] },
+          { date: "2027-02-11", type: "scripture", lessons: [20] },
+          { date: "2027-02-12", type: "lifeprep", lessons: [201] }
         ]
       },
       {
-        cfm: "Isaiah 13–14; 22; 24–30; 35",
+        cfm: "Matthew 6–7",
         days: [
-          { date: "2026-09-21", type: "lifeprep", lessons: [192] },
-          { date: "2026-09-22", type: "scripture", lessons: [117] },
-          { date: "2026-09-23", type: "lifeprep", lessons: [193] },
-          { date: "2026-09-24", type: "scripture", lessons: [118] },
-          { date: "2026-09-25", type: "lifeprep", lessons: [194] }
+          { date: "2027-02-15", type: "noschool", title: "No School" },
+          { date: "2027-02-16", type: "scripture", lessons: [21] },
+          { date: "2027-02-17", type: "scripture", lessons: [22] },
+          { date: "2027-02-18", type: "scripture", lessons: [23], notes: "Possibly also study Matthew 7:6–29" },
+          { date: "2027-02-19", type: "mastery", lessons: [24] }
         ]
       },
       {
-        id: "oct",
-        cfm: "Isaiah 40–49",
+        cfm: "Matthew 8; Mark 2–4; Luke 7",
         days: [
-          { date: "2026-09-28", type: "scripture", lessons: [119] },
-          { date: "2026-09-29", type: "scripture", lessons: [120] },
-          { date: "2026-09-30", type: "scripture", lessons: [121] },
-          { date: "2026-10-01", type: "mastery", lessons: [122] },
-          { date: "2026-10-02", type: "lifeprep", lessons: [205] }
+          { date: "2027-02-22", type: "scripture", lessons: [25] },
+          { date: "2027-02-23", type: "scripture", lessons: [26] },
+          { date: "2027-02-24", type: "scripture", lessons: [27] },
+          { date: "2027-02-25", type: "lifeprep", lessons: [162] },
+          { date: "2027-02-26", type: "lifeprep", lessons: [167] }
         ]
       },
       {
-        cfm: "Isaiah 50–57",
+        id: "mar",
+        cfm: "Matthew 9–10; Mark 5; Luke 9",
         days: [
-          { date: "2026-10-05", type: "lifeprep", lessons: [206] },
-          { date: "2026-10-06", type: "scripture", lessons: [123] },
-          { date: "2026-10-07", type: "scripture", lessons: [124] },
-          { date: "2026-10-08", type: "scripture", lessons: [125] },
-          { date: "2026-10-09", type: "lifeprep", lessons: [195] }
+          { date: "2027-03-01", type: "scripture", lessons: [28], notes: "Possibly also study Mark 5:1–20" },
+          { date: "2027-03-02", type: "scripture", lessons: [29], notes: "Possibly also study Matthew 9:27–34" },
+          { date: "2027-03-03", type: "lifeprep", lessons: [172] },
+          { date: "2027-03-04", type: "scripture", lessons: [30] },
+          { date: "2027-03-05", type: "assess", lessons: [31] }
         ]
       },
       {
-        cfm: "Isaiah 58–66",
+        cfm: "Matthew 11–12; Luke 11",
         days: [
-          { date: "2026-10-12", type: "scripture", lessons: [126] },
-          { date: "2026-10-13", type: "scripture", lessons: [127] },
-          { date: "2026-10-14", type: "scripture", lessons: [128], extra: [196], notes: "Also Life Prep #196: Responsibility to Share the Gospel" },
-          { date: "2026-10-15", type: "noschool", title: "No Seminary (Fall Break)" },
-          { date: "2026-10-16", type: "noschool", title: "No Seminary (Fall Break)" }
+          { date: "2027-03-08", type: "lifeprep", lessons: [178] },
+          { date: "2027-03-09", type: "scripture", lessons: [32], notes: "Possibly also study Matthew 11:1–27" },
+          { date: "2027-03-10", type: "scripture", lessons: [33] },
+          { date: "2027-03-11", type: "scripture", lessons: [34] },
+          { date: "2027-03-12", type: "lifeprep", lessons: [182] }
         ]
       },
       {
-        cfm: "Jeremiah 1–3; 7; 16–18; 20",
+        cfm: "Matthew 13; Luke 8, 13",
         days: [
-          { date: "2026-10-19", type: "scripture", lessons: [130] },
-          { date: "2026-10-20", type: "lifeprep", lessons: [197] },
-          { date: "2026-10-21", type: "scripture", lessons: [131] },
-          { date: "2026-10-22", type: "scripture", lessons: [132] },
-          { date: "2026-10-23", type: "assess", lessons: [133], notes: "Each student needs to attend one Assess Your Learning this semester for credit." }
+          { date: "2027-03-15", type: "scripture", lessons: [35] },
+          { date: "2027-03-16", type: "scripture", lessons: [36] },
+          { date: "2027-03-17", type: "scripture", lessons: [37] },
+          { date: "2027-03-18", type: "lifeprep", lessons: [189] },
+          { date: "2027-03-19", type: "lifeprep", lessons: [193] }
         ]
       },
       {
-        cfm: "Jeremiah 31–33; 36–38; Lamentations 1; 3",
+        cfm: "Easter Week",
         days: [
-          { date: "2026-10-26", type: "scripture", lessons: [134] },
-          { date: "2026-10-27", type: "lifeprep", lessons: [198] },
-          { date: "2026-10-28", type: "scripture", lessons: [135] },
-          { date: "2026-10-29", type: "scripture", lessons: [136] },
-          { date: "2026-10-30", type: "mastery", lessons: [137] }
+          { date: "2027-03-22", type: "noschool", title: "Spring Break (No School)" },
+          { date: "2027-03-23", type: "noschool", title: "Spring Break (No School)" },
+          { date: "2027-03-24", type: "noschool", title: "Spring Break (No School)" },
+          { date: "2027-03-25", type: "noschool", title: "Spring Break (No School)" },
+          { date: "2027-03-26", type: "noschool", title: "Spring Break (No School)" }
         ]
       },
       {
-        id: "nov",
-        cfm: "Ezekiel 1–3; 33–34; 36–37; 47",
+        id: "apr",
+        cfm: "Matthew 14; Mark 6; John 5–6",
         days: [
-          { date: "2026-11-02", type: "scripture", lessons: [138] },
-          { date: "2026-11-03", type: "scripture", lessons: [139] },
-          { date: "2026-11-04", type: "lifeprep", lessons: [199] },
-          { date: "2026-11-05", type: "scripture", lessons: [140] },
-          { date: "2026-11-06", type: "scripture", lessons: [141] }
+          { date: "2027-03-29", type: "scripture", lessons: [38], notes: "Possibly also study John 5:1–18" },
+          { date: "2027-03-30", type: "scripture", lessons: [39] },
+          { date: "2027-03-31", type: "scripture", lessons: [40] },
+          { date: "2027-04-01", type: "scripture", lessons: [41] },
+          { date: "2027-04-02", type: "lifeprep", lessons: [205] }
         ]
       },
       {
-        cfm: "Daniel 1–7",
+        cfm: "Matthew 15–17; Mark 7–9",
         days: [
-          { date: "2026-11-09", type: "lifeprep", lessons: [200] },
-          { date: "2026-11-10", type: "scripture", lessons: [142] },
-          { date: "2026-11-11", type: "scripture", lessons: [143] },
-          { date: "2026-11-12", type: "scripture", lessons: [144] },
-          { date: "2026-11-13", type: "scripture", lessons: [145] }
+          { date: "2027-04-05", type: "lifeprep", lessons: [206] },
+          { date: "2027-04-06", type: "scripture", title: "Matthew 15; Mark 8:22–26", notes: "Scripture study — no separate lesson in the manual." },
+          { date: "2027-04-07", type: "scripture", lessons: [42] },
+          { date: "2027-04-08", type: "scripture", lessons: [43], title: "Matthew 16:18–19; 17:1–17: The Keys of the Kingdom of Heaven", notes: "Possibly also study Matthew 16:21–28" },
+          { date: "2027-04-09", type: "mastery", lessons: [44] }
         ]
       },
       {
-        cfm: "Hosea 1–6; 10–14; Joel",
+        cfm: "Matthew 18; Luke 10",
         days: [
-          { date: "2026-11-16", type: "lifeprep", lessons: [201] },
-          { date: "2026-11-17", type: "scripture", lessons: [146] },
-          { date: "2026-11-18", type: "scripture", lessons: [147] },
-          { date: "2026-11-19", type: "assess", lessons: [148], notes: "Each student needs to attend one Assess Your Learning this semester for credit." },
-          { date: "2026-11-20", type: "scripture", lessons: [149, 150], notes: "Combined Amos lessons (#149–150)" }
+          { date: "2027-04-12", type: "lifeprep", lessons: [197] },
+          { date: "2027-04-13", type: "scripture", lessons: [45], notes: "Possibly also study Luke 17:1–10" },
+          { date: "2027-04-14", type: "scripture", lessons: [46] },
+          { date: "2027-04-15", type: "lifeprep", lessons: [202] },
+          { date: "2027-04-16", type: "assess", lessons: [47] }
         ]
       },
       {
-        cfm: "Amos; Obadiah; Jonah",
+        cfm: "John 7–10",
         days: [
-          { date: "2026-11-23", type: "noschool", title: "Thanksgiving Break (No School)" },
-          { date: "2026-11-24", type: "noschool", title: "Thanksgiving Break" },
-          { date: "2026-11-25", type: "noschool", title: "Thanksgiving Break" },
-          { date: "2026-11-26", type: "noschool", title: "Thanksgiving Break" },
-          { date: "2026-11-27", type: "noschool", title: "Thanksgiving Break" }
+          { date: "2027-04-19", type: "scripture", lessons: [48] },
+          { date: "2027-04-20", type: "scripture", lessons: [49] },
+          { date: "2027-04-21", type: "scripture", lessons: [50] },
+          { date: "2027-04-22", type: "scripture", lessons: [51] },
+          { date: "2027-04-23", type: "noschool", title: "No School" }
         ]
       },
       {
-        id: "dec",
-        cfm: "Micah; Nahum; Habakkuk; Zephaniah",
+        cfm: "Luke 12–17; John 11",
         days: [
-          { date: "2026-11-30", type: "scripture", lessons: [151] },
-          { date: "2026-12-01", type: "lifeprep", lessons: [202] },
-          { date: "2026-12-02", type: "scripture", lessons: [152] },
-          { date: "2026-12-03", type: "scripture", lessons: [153] },
-          { date: "2026-12-04", type: "mastery", lessons: [154] }
+          { date: "2027-04-26", type: "scripture", lessons: [52], notes: "Or study Luke 12:13–21; 14:7–35" },
+          { date: "2027-04-27", type: "scripture", lessons: [53], notes: "Option to combine Luke 15 studies (#52–53)" },
+          { date: "2027-04-28", type: "scripture", title: "Luke 16", notes: "Scripture study — no separate lesson in the manual." },
+          { date: "2027-04-29", type: "scripture", lessons: [54] },
+          { date: "2027-04-30", type: "scripture", lessons: [55] }
         ]
       },
       {
-        cfm: "Haggai; Zechariah 1–4; 7–14",
+        id: "may",
+        cfm: "Matthew 19–20; Mark 10; Luke 18",
         days: [
-          { date: "2026-12-07", type: "lifeprep", lessons: [203] },
-          { date: "2026-12-08", type: "scripture", lessons: [155] },
-          { date: "2026-12-09", type: "scripture", lessons: [156] },
-          { date: "2026-12-10", type: "scripture", lessons: [157], notes: "Pacing guide: Zechariah 7–14" },
-          { date: "2026-12-11", type: "lifeprep", lessons: [204] }
-        ]
-      },
-      {
-        cfm: "Malachi",
-        days: [
-          { date: "2026-12-14", type: "lifeprep", lessons: [208] },
-          { date: "2026-12-15", type: "scripture", lessons: [158, 159] },
-          { date: "2026-12-16", type: "noschool", title: "No Seminary" },
-          { date: "2026-12-17", type: "noschool", title: "No Seminary" },
-          { date: "2026-12-18", type: "noschool", title: "No Seminary" }
+          { date: "2027-05-03", type: "lifeprep", lessons: [163] },
+          { date: "2027-05-04", type: "scripture", lessons: [56], notes: "Possibly also study Matthew 19:13–15" },
+          { date: "2027-05-05", type: "scripture", lessons: [57], notes: "Possibly also study Mark 10:46–52" },
+          { date: "2027-05-06", type: "scripture", lessons: [58], notes: "Possibly also study Matthew 20:20–28" },
+          { date: "2027-05-07", type: "lifeprep", lessons: [174] }
         ]
       }
     ];
@@ -786,7 +831,7 @@
       if (type === "lifeprep") return ['lifeprep', 'Life Prep'];
       if (type === "assess") return ['assess', 'Assessment'];
       if (type === "mastery") return ['mastery', 'Mastery'];
-      if (type === "noschool" || type === "event") return ['event', type === "event" ? "Special" : "No class"];
+      if (type === "noschool" || type === "event") return [type === "event" ? "event" : "noschool", type === "event" ? "Special" : "No class"];
       return ['scripture', 'Scripture'];
     }
 
@@ -824,7 +869,7 @@
         const title = day.title && unique.length === 1 ? day.title : lessonTitle(n);
         const label = `#${n} · ${title}`;
         if (!url) return `<span class="plain-title">${escapeHtml(label)}</span>`;
-        return `<a class="lesson-link" href="${url}" target="_blank" rel="noopener noreferrer"><span class="arrow" aria-hidden="true">↗</span><span>${escapeHtml(label)}</span></a>`;
+        return `<a class="lesson-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"><span class="arrow" aria-hidden="true">↗</span><span>${escapeHtml(label)}</span></a>`;
       }).join("")}</div>`;
     }
 
@@ -833,7 +878,8 @@
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
     }
 
     function isToday(iso) {
@@ -854,7 +900,7 @@
     function render() {
       const root = document.getElementById("weeks");
       root.innerHTML = WEEKS.map((week) => {
-        const monthId = week.id ? ` id="${week.id}"` : "";
+        const monthId = week.id ? ` id="${escapeHtml(week.id)}"` : "";
         const rows = week.days.map((day) => {
           const { dow, label } = formatDate(day.date);
           const [badgeClass, badgeText] = badgeFor(day.type);
@@ -862,13 +908,13 @@
           const fkey = filterKey(day.type);
           const notes = day.notes || "";
           return `
-            <tr class="${rowClass(day.type)}${today}" data-filter="${fkey}" data-date="${day.date}">
+            <tr class="${escapeHtml(rowClass(day.type))}${today}" data-filter="${escapeHtml(fkey)}" data-date="${escapeHtml(day.date)}">
               <td class="date-cell">
-                <span class="dow">${dow}</span>
-                <span class="date-num">${label}</span>
+                <span class="dow">${escapeHtml(dow)}</span>
+                <span class="date-num">${escapeHtml(label)}</span>
               </td>
               <td>
-                <span class="badge ${badgeClass}">${badgeText}</span>
+                <span class="badge ${escapeHtml(badgeClass)}">${escapeHtml(badgeText)}</span>
                 ${renderLessonLinks(day)}
                 ${notes ? `<div class="notes-mobile">${escapeHtml(notes)}</div>` : ""}
               </td>
@@ -880,7 +926,7 @@
           <section class="week"${monthId}>
             <div class="week-head">
               <h3>Come, Follow Me: ${escapeHtml(week.cfm)}</h3>
-              <div class="week-range">${weekDateRange(week.days)}</div>
+              <div class="week-range">${escapeHtml(weekDateRange(week.days))}</div>
             </div>
             <table>
               <thead>
@@ -915,8 +961,12 @@
 
     document.querySelectorAll(".chip").forEach((chip) => {
       chip.addEventListener("click", () => {
-        document.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+        document.querySelectorAll(".chip").forEach((c) => {
+          c.classList.remove("active");
+          c.setAttribute("aria-pressed", "false");
+        });
         chip.classList.add("active");
+        chip.setAttribute("aria-pressed", "true");
         applyFilter(chip.dataset.filter);
       });
     });
